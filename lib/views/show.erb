@@ -1,0 +1,22 @@
+<html>
+  <head>
+    <title>Potin n°<%= id %></title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <header>
+      <h1>🗣️ The Gossip Project</h1>
+    </header>
+
+    <div class="container">
+      <div class="gossip-card">
+        <h2>Potin n°<%= id %></h2>
+        <p><strong>✍️ Auteur :</strong> <%= gossip.author %></p>
+        <p><strong>💬 Potin :</strong> <%= gossip.content %></p>
+        <a href='/gossips/<%= id %>/edit' class="btn">Éditer ce potin</a>
+        &nbsp;
+        <a href='/'>Retour à l'accueil</a>
+      </div>
+    </div>
+  </body>
+</html>

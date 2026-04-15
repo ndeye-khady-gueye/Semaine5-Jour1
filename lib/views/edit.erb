@@ -1,0 +1,27 @@
+<html>
+  <head>
+    <title>Éditer un potin</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <header>
+      <h1>🗣️ The Gossip Project</h1>
+    </header>
+
+    <div class="container">
+      <div class="gossip-card">
+        <h2>Éditer le potin n°<%= id %></h2>
+        <form action='/gossips/<%= id %>/edit' method='POST'>
+          <label>Ton nom :</label>
+          <input type='text' name='gossip_author' value='<%= gossip.author %>'/>
+          <label>Ton potin :</label>
+          <input type='text' name='gossip_content' value='<%= gossip.content %>'/>
+          <br/><br/>
+          <input type='submit' value='Modifier ✅'/>
+        </form>
+        <br/>
+        <a href='/'>Retour à l'accueil</a>
+      </div>
+    </div>
+  </body>
+</html>

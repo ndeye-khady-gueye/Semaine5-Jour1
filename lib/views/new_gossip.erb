@@ -1,0 +1,27 @@
+<html>
+  <head>
+    <title>Créer un potin</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <header>
+      <h1>🗣️ The Gossip Project</h1>
+    </header>
+
+    <div class="container">
+      <div class="gossip-card">
+        <h2>Crée un potin ! 🗣️</h2>
+        <form action='/gossips/new' method='POST'>
+          <label>Ton nom :</label>
+          <input type='text' name='gossip_author' placeholder='Ton nom...'/>
+          <label>Ton potin :</label>
+          <input type='text' name='gossip_content' placeholder='Balance ton potin...'/>
+          <br/><br/>
+          <input type='submit' value='Envoyer 🚀'/>
+        </form>
+        <br/>
+        <a href='/'>Retour à l'accueil</a>
+      </div>
+    </div>
+  </body>
+</html>

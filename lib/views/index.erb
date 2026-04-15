@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <title>The Gossip Project</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <header>
+      <h1>🗣️ The Gossip Project</h1>
+    </header>
+
+    <div class="container">
+      <a href='/gossips/new' class="btn">+ Créer un nouveau potin</a>
+      <br/><br/>
+
+      <% gossips.each_with_index do |gossip, index| %>
+        <div class="gossip-card">
+          <p><strong>✍️ <%= gossip.author %></strong></p>
+          <p>💬 <%= gossip.content %></p>
+          <a href='/gossips/<%= index %>'>Voir ce potin</a>
+        </div>
+      <% end %>
+    </div>
+  </body>
+</html>
